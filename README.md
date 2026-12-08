@@ -1,0 +1,86 @@
+# Aditya Sharma
+
+### Finance | Economics | Business & Data Analytics
+
+Based in Toronto, Ontario, Canada
+
+## About Me
+
+I am a Bachelor of Commerce (Honours) graduate from Toronto Metropolitan University, specializing in Economics and Management Science with a minor in Finance.
+
+My interests lie at the intersection of financial analysis, quantitative modelling, business strategy, risk assessment and data-driven decision-making.
+
+I enjoy transforming complex financial and economic data into actionable insights through structured analysis, financial models and statistical methodologies.
+
+## Technical Skills
+
+| Category | Tools & Competencies |
+|---|---|
+| Financial Modelling | DCF, WACC, NPV, IRR, Cash Flow Analysis |
+| Data Analytics | SQL, R, Stata |
+| Business Intelligence | Power BI, Power Query |
+| Microsoft Excel | VBA, PivotTables, XLOOKUP, Solver, Goal Seek |
+| Statistical Analysis | Regression, Econometrics, Forecasting |
+| Risk Analysis | Scenario Analysis, Sensitivity Analysis |
+
+## Featured Projects
+
+The following academic and simulated analytical projects represent my financial and quantitative modelling experience. Supporting files and documentation will be added as they are prepared for publication.
+
+### Econometric & Statistical Research
+- Analysed a panel dataset containing 336 observations.
+- Applied fixed-effects regression and robust statistical inference using R and Stata.
+
+### Canadian Tire Corporation – DCF Valuation
+- Developed a five-year discounted cash flow model.
+- Evaluated valuation assumptions, cost of capital and sensitivity scenarios.
+
+### Infrastructure Investment Appraisal
+- Evaluated a hypothetical $180 million transportation infrastructure investment over a 20-year horizon.
+- Assessed economic feasibility, investment risks and alternative scenarios.
+
+### Mortgage Portfolio & Structured Finance
+- Modelled a hypothetical $300 million mortgage portfolio over 360 months.
+- Analysed principal repayments, interest cash flows and prepayment assumptions.
+
+### Residential Development Financial Modelling
+- Developed a 48-month financial model for a hypothetical residential development.
+- Evaluated projected revenue of $162.5 million, financing requirements, profitability and investment risks.
+
+### Investment Portfolio Management
+- Managed a simulated $1 million investment portfolio.
+- Applied portfolio allocation, investment research and performance analysis.
+
+## Education
+
+**Toronto Metropolitan University**
+
+Bachelor of Commerce (Honours), 2026
+
+- Economics and Management Science
+- Minor in Finance
+
+## Certifications
+
+- Excel Skills for Business: Intermediate II — Macquarie University
+- Demand Analytics — Rutgers University
+- SQL for Data Science — University of California, Davis
+
+## Currently Developing
+
+- Insurance Pricing & Risk Analytics
+- SME Credit Risk & Lending Analysis
+- SQL Business Analytics
+- Power BI Financial Performance Dashboards
+
+## Career Interests
+
+Financial Analysis | Business Analytics | Investment Research | Credit Risk | Corporate Finance | Business Intelligence
+
+## Connect With Me
+
+[LinkedIn – Aditya Sharma](https://www.linkedin.com/in/aditya-sharma-4328b7264)
+
+---
+
+*Using financial modelling, economic reasoning and data analytics to support better business decisions.*

@@ -27,9 +27,12 @@ I enjoy transforming complex financial and economic data into actionable insight
 
 The following academic and simulated analytical projects represent my financial and quantitative modelling experience. Supporting files and documentation will be added as they are prepared for publication.
 
-### Econometric & Statistical Research
-- Analysed a panel dataset containing 336 observations.
-- Applied fixed-effects regression and robust statistical inference using R and Stata.
+### [Applied Econometrics & Statistical Modelling](https://github.com/adityasharma0076/applied-econometrics-research)
+
+- Analysed five empirical datasets comprising 271,213 observations across labour economics, public policy and behavioural economics.
+- Applied OLS, instrumental variables (2SLS), fixed-effects regression, logistic and probit models.
+- Evaluated statistical significance, confidence intervals, endogeneity and model sensitivity using Stata.
+- Developed an AI-assisted research portfolio featuring 30 recorded coefficient estimates, statistical visualizations, reconstructed Stata code and documented replication limitations.
 
 ### [Canadian Tire Corporation – DCF Valuation](https://github.com/adityasharma0076/canadian-tire-dcf-valuation)
 - Developed a five-year discounted cash flow model.

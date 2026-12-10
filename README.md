@@ -39,9 +39,12 @@ The following academic and simulated analytical projects represent my financial 
 - Evaluated a hypothetical $180 million transportation infrastructure investment over a 20-year horizon.
 - Assessed economic feasibility, investment risks and alternative scenarios.
 
-### Mortgage Portfolio & Structured Finance
-- Modelled a hypothetical $300 million mortgage portfolio over 360 months.
-- Analysed principal repayments, interest cash flows and prepayment assumptions.
+### [Mortgage-Backed Securities & Quantitative Risk Analytics](https://github.com/adityasharma0076/mortgage-backed-securities-analytics)
+- Modelled a hypothetical $300 million mortgage-backed securities portfolio over a 360-month horizon.
+- Analysed cash flows, prepayment risk, tranche structures, duration, convexity and interest rate sensitivity.
+- Developed an Excel valuation model, Python implementation, scenario analysis, risk dashboard and model validation framework as an AI-assisted educational portfolio project.
+
+
 
 ### [Residential Development Financial Modelling](https://github.com/adityasharma0076/residential-development-financial-model)
 - Developed a 48-month financial model for a hypothetical residential development.

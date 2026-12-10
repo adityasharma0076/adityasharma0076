@@ -31,7 +31,7 @@ The following academic and simulated analytical projects represent my financial 
 - Analysed a panel dataset containing 336 observations.
 - Applied fixed-effects regression and robust statistical inference using R and Stata.
 
-### Canadian Tire Corporation – DCF Valuation
+### [Canadian Tire Corporation – DCF Valuation](https://github.com/adityasharma0076/canadian-tire-dcf-valuation)
 - Developed a five-year discounted cash flow model.
 - Evaluated valuation assumptions, cost of capital and sensitivity scenarios.
 
@@ -43,7 +43,7 @@ The following academic and simulated analytical projects represent my financial 
 - Modelled a hypothetical $300 million mortgage portfolio over 360 months.
 - Analysed principal repayments, interest cash flows and prepayment assumptions.
 
-### Residential Development Financial Modelling
+### [Residential Development Financial Modelling](https://github.com/adityasharma0076/residential-development-financial-model)
 - Developed a 48-month financial model for a hypothetical residential development.
 - Evaluated projected revenue of $162.5 million, financing requirements, profitability and investment risks.
 

@@ -56,9 +56,13 @@ The following academic and simulated analytical projects represent my financial 
 - Developed a 48-month financial model for a hypothetical residential development.
 - Evaluated projected revenue of $162.5 million, financing requirements, profitability and investment risks.
 
-### Investment Portfolio Management
-- Managed a simulated $1 million investment portfolio.
-- Applied portfolio allocation, investment research and performance analysis.
+### [Quantitative Portfolio Management & Strategy Backtesting](https://github.com/adityasharma0076/quantitative-investment-research)
+
+- Developed a quantitative research framework comparing four systematic portfolio strategies across eight ETF exposures.
+- Implemented momentum signals, constrained mean-variance optimization, monthly rebalancing and transaction-cost modelling.
+- Evaluated Sharpe ratio, Sortino ratio, beta, alpha, VaR, CVaR and maximum drawdown.
+- Conducted 34 sensitivity configurations and automated model validation using Python and SQL.
+- Published a reproducible demonstration using synthetic data.
 
 ## Education
 

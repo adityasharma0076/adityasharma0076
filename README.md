@@ -38,9 +38,12 @@ The following academic and simulated analytical projects represent my financial 
 - Developed a five-year discounted cash flow model.
 - Evaluated valuation assumptions, cost of capital and sensitivity scenarios.
 
-### Infrastructure Investment Appraisal
-- Evaluated a hypothetical $180 million transportation infrastructure investment over a 20-year horizon.
-- Assessed economic feasibility, investment risks and alternative scenarios.
+### [Infrastructure Investment & Project Finance Analysis](https://github.com/adityasharma0076/infrastructure-investment-appraisal)
+
+- Evaluated a hypothetical CAD $180 million transit infrastructure investment over a 20-year appraisal horizon.
+- Calculated an economic NPV of $63.88 million, a benefit-cost ratio of 1.18x and an operator financial NPV of -$307.06 million.
+- Assessed investment feasibility through ridership forecasts, discounted cash flows, capital expenditure and scenario sensitivity analysis.
+- Presented findings through an Excel financial model, Python scenario analysis, investment dashboard and infrastructure advisory report.
 
 ### [Mortgage-Backed Securities & Quantitative Risk Analytics](https://github.com/adityasharma0076/mortgage-backed-securities-analytics)
 - Modelled a hypothetical $300 million mortgage-backed securities portfolio over a 360-month horizon.
